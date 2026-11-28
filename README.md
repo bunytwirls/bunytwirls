@@ -18,23 +18,23 @@
 <table>
   <tbody>
     <tr>
-      <td valign="top" width="39%">
+      <td valign="top">
         <details>
           <summary><img src="assets/sticker_2.png" width="28" align="middle" alt="">&#8288;&nbsp;<strong>Multimodal&nbsp;classification</strong></summary>
           <p>How do prompting and fusion choices affect classification?</p>
           <p>My undergraduate thesis benchmarks prompting and fusion methods for multimodal classification. Supervised by Dr. Farig Yousuf Sadeque.</p>
         </details>
       </td>
-      <td valign="top" width="32%">
+      <td valign="top">
         <details>
-          <summary><img src="assets/sticker_3.png" width="28" align="middle" alt=""> <strong>AI-likeness judgments</strong></summary>
+          <summary><img src="assets/sticker_3.png" width="28" align="middle" alt="">&#8288;&nbsp;<strong>AI-likeness&nbsp;judgments</strong></summary>
           <p>How do people calibrate their judgments of what seems AI-generated?</p>
           <p>This HCI project studies self-calibration in judgments of AI-likeness. Supervised by Dr. Farida Chowdhury.</p>
         </details>
       </td>
-      <td valign="top" width="29%">
+      <td valign="top">
         <details>
-          <summary><img src="assets/skicker_1.png" width="28" align="middle" alt=""> <strong>Image segmentation</strong></summary>
+          <summary><img src="assets/skicker_1.png" width="28" align="middle" alt="">&#8288;&nbsp;<strong>Image&nbsp;segmentation</strong></summary>
           <p>How do traditional U-Net models compare with MetaSeg?</p>
           <p>An independent research project comparing traditional U-Net models with MetaSeg for image segmentation.</p>
         </details>
